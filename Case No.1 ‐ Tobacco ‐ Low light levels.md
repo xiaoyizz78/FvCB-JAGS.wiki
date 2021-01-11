@@ -11,15 +11,11 @@
 
 ### 2.1 | Issue (1)  
 - Estimated J[2], i.e. J corresponds to 300PPFD, does not converge in the traceplot. In another word, it varies between the intial prior range.  
-[[images/case1_tobacco_traceplot.png]]  
-
-test image size
-<img src="images/case1_tobacco_traceplot.png" width="100" height="100">  
-
+<img src="images/case1_tobacco_traceplot.png" width="500" height="500">  
 
 ### 2.2 | Issue (2)  
 - Observe bifurcation of predicted curves based on FvCB_JAGS estimation.  
-[[images/case1_tobacco_predictcurves.png]]  
+<img src="images/case1_tobacco_predictcurves.png" width="500" height="500">  
 
 ### 3 | Diagnosis  
 - For this specific tobacco leaf, An-Ci curve under 300PPFD is not RuBP regeneration-limited. 
