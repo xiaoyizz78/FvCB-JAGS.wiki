@@ -13,6 +13,10 @@
 - Estimated J[2], i.e. J corresponds to 300PPFD, does not converge in the traceplot. In another word, it varies between the intial prior range.  
 [[images/case1_tobacco_traceplot.png]]  
 
+test image size
+<img src="images/case1_tobacco_traceplot.png" width="100" height="100">  
+
+
 ### 2.2 | Issue (2)  
 - Observe bifurcation of predicted curves based on FvCB_JAGS estimation.  
 [[images/case1_tobacco_predictcurves.png]]  
