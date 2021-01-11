@@ -6,4 +6,4 @@ Here we archive more FvCB_JAGS examples.
 | [Case No.1 - Tobacco - Low light levels issue](https://github.com/xiaoyizz78/FvCB-JAGS/wiki/Case-No.1-%E2%80%90-Tobacco-%E2%80%90-Low-light-levels-issue) | Issue with selection of low light levels |
 | [Case No.2 - Rice - Data quality](https://github.com/xiaoyizz78/FvCB-JAGS/wiki/Case-No.2-%E2%80%90-Rice-%E2%80%90-Data-quality) | Check data quality from outputs during Bayesian estimation |  
 
-If you have any question, case or comment, please feel free to contact us.
+If you have any question, request or comment, please feel free to contact us.
